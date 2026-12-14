@@ -1,0 +1,6 @@
+[submodule "Source/ThirdParty/WebView4Delphi"]
+	path = Source/ThirdParty/WebView4Delphi
+	url = https://github.com/salvadordf/WebView4Delphi.git
+[submodule "Source/ThirdParty/cnvcl"]
+	path = Source/ThirdParty/cnvcl
+	url = https://github.com/cnpack/cnvcl.git

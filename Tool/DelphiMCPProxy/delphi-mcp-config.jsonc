@@ -1,0 +1,13 @@
+{
+  // Delphi Code MCP Server configuration
+  // This tells the AI tool to connect via stdio proxy
+  "mcpServers": {
+    "delphi-code": {
+      "command": "cmd",
+      "args": ["/c", "Tool\\DelphiMCPProxy\\delphi-mcp-proxy.cmd"],
+      "env": {},
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}

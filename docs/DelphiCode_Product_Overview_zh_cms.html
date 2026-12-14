@@ -1,0 +1,60 @@
+<h1 style="color:#1d4ed8;border-bottom:3px solid #2563eb;padding-bottom:0.3em;font-family:Arial,Helvetica,sans-serif;font-size:1.9em;">DelphiCode — 面向 Delphi 的 AI 赋能开发工具</h1>
+<p style="font-family:Arial,Helvetica,sans-serif;line-height:1.7;color:#1f2937;">DelphiCode 是集成于 Delphi IDE 中的 AI 开发助手。它让你的 IDE 与当前最主流的
+agent harness（代理框架）——<strong style="color:#1d4ed8;">OpenCode、Claude Code、Codex</strong> 无缝对接，让 AI
+直接在 IDE 内部读取、修改并构建你的 Delphi 工程。</p>
+<hr />
+<h2 style="color:#1d4ed8;border-bottom:1px solid #e5e7eb;padding-bottom:0.3em;font-family:Arial,Helvetica,sans-serif;font-size:1.45em;">兼容你已经在用的 Agent</h2>
+<p style="font-family:Arial,Helvetica,sans-serif;line-height:1.7;color:#1f2937;">DelphiCode 现成支持当今最广泛使用的三种 agent harness：</p>
+<ul style="font-family:Arial,Helvetica,sans-serif;line-height:1.7;color:#1f2937;margin:0.5em 0 1em 1.5em;">
+<li style="margin:0.35em 0;"><strong style="color:#1d4ed8;">OpenCode</strong></li>
+<li style="margin:0.35em 0;"><strong style="color:#1d4ed8;">Claude Code</strong></li>
+<li style="margin:0.35em 0;"><strong style="color:#1d4ed8;">Codex</strong></li>
+</ul>
+<p style="font-family:Arial,Helvetica,sans-serif;line-height:1.7;color:#1f2937;">三种全部开箱即用——一次注册，随时切换。未来版本还会支持更多的 agent
+harness，让你继续选择自己信任的工具，而 DelphiCode 始终让它们与你的 IDE 无缝协作。</p>
+<hr />
+<h2 style="color:#1d4ed8;border-bottom:1px solid #e5e7eb;padding-bottom:0.3em;font-family:Arial,Helvetica,sans-serif;font-size:1.45em;">真正理解你工程的聊天面板</h2>
+<p style="font-family:Arial,Helvetica,sans-serif;line-height:1.7;color:#1f2937;">集成于 IDE 内的聊天面板，让 AI 能真正接触到你的工作：</p>
+<ul style="font-family:Arial,Helvetica,sans-serif;line-height:1.7;color:#1f2937;margin:0.5em 0 1em 1.5em;">
+<li style="margin:0.35em 0;"><strong style="color:#1d4ed8;">流式响应</strong> — 实时看到回答逐字呈现，随时可以取消</li>
+<li style="margin:0.35em 0;"><strong style="color:#1d4ed8;">思考过程</strong> — 模型每一步的推理都以可折叠区块展示，让你清楚它是如何得出结论的</li>
+<li style="margin:0.35em 0;"><strong style="color:#1d4ed8;">Diff 视图 + 语法高亮</strong> — 每一次文件修改都以前后对照的清晰 diff 展示，并带
+  正确的语法高亮，让你始终清楚 AI 改了什么</li>
+<li style="margin:0.35em 0;"><strong style="color:#1d4ed8;"><code style="background:#f3f4f6;border-radius:3px;padding:0.15em 0.4em;font-family:Consolas,Monaco,monospace;font-size:0.92em;">@文件</code> 引用</strong> — 输入 <code style="background:#f3f4f6;border-radius:3px;padding:0.15em 0.4em;font-family:Consolas,Monaco,monospace;font-size:0.92em;">@</code> 即可从工程中选取任意文件，自动展开为完整路径，让 AI 操作正确的源码</li>
+<li style="margin:0.35em 0;"><strong style="color:#1d4ed8;">粘贴截图</strong> — 可将设计稿或截图作为参考图粘贴，支持多张附件、预览后发送，让 AI 以你的所见为依据</li>
+<li style="margin:0.35em 0;"><strong style="color:#1d4ed8;">历史记录持久化</strong> — 关闭并重新打开面板后，对话依然保留</li>
+</ul>
+<hr />
+<h2 style="color:#1d4ed8;border-bottom:1px solid #e5e7eb;padding-bottom:0.3em;font-family:Arial,Helvetica,sans-serif;font-size:1.45em;">AI 操作的是 IDE，而不仅仅是代码</h2>
+<p style="font-family:Arial,Helvetica,sans-serif;line-height:1.7;color:#1f2937;">DelphiCode 让 agent 与 IDE 自身的状态协作，而不是与磁盘上的过期文件打交道：</p>
+<ul style="font-family:Arial,Helvetica,sans-serif;line-height:1.7;color:#1f2937;margin:0.5em 0 1em 1.5em;">
+<li style="margin:0.35em 0;"><strong style="color:#1d4ed8;">读取 IDE 的真实状态</strong> — 包括你尚未保存的修改</li>
+<li style="margin:0.35em 0;"><strong style="color:#1d4ed8;">通过 IDE 编辑工程文件</strong> — 编辑器视图、撤销历史与磁盘文件保持同步</li>
+<li style="margin:0.35em 0;"><strong style="color:#1d4ed8;">添加组件并设置属性</strong> — TButton、TEdit 及任意 VCL 组件，直接放置到窗体设计器上</li>
+<li style="margin:0.35em 0;"><strong style="color:#1d4ed8;">创建新窗体</strong> — 自动生成完整的单元模板</li>
+<li style="margin:0.35em 0;"><strong style="color:#1d4ed8;">编译工程并获取全部错误</strong> — 包含文件、行号与消息，让 AI 修复代码并反复验证，直至构建通过</li>
+<li style="margin:0.35em 0;"><strong style="color:#1d4ed8;">像你一样看到窗体</strong> — 捕获当前设计器状态为图片，让 AI 将界面与你提供的设计稿对齐</li>
+</ul>
+<p style="font-family:Arial,Helvetica,sans-serif;line-height:1.7;color:#1f2937;">由此形成完整闭环：<strong>粘贴截图 → AI 查看你当前的窗体 → 添加组件并设置属性 →
+编译 → 检查结果 → 反复迭代</strong>，直至匹配你的设计。</p>
+<hr />
+<h2 style="color:#1d4ed8;border-bottom:1px solid #e5e7eb;padding-bottom:0.3em;font-family:Arial,Helvetica,sans-serif;font-size:1.45em;">支持环境</h2>
+<ul style="font-family:Arial,Helvetica,sans-serif;line-height:1.7;color:#1f2937;margin:0.5em 0 1em 1.5em;">
+<li style="margin:0.35em 0;"><strong style="color:#1d4ed8;">Delphi / C++Builder</strong> — 每个主要 IDE 版本均有专属构建，覆盖 Delphi 10 到
+  最新版本；同时支持 32 位与 64 位 IDE</li>
+<li style="margin:0.35em 0;"><strong style="color:#1d4ed8;">Agent harness</strong> — OpenCode、Claude Code、Codex</li>
+</ul>
+<hr />
+<h2 style="color:#1d4ed8;border-bottom:1px solid #e5e7eb;padding-bottom:0.3em;font-family:Arial,Helvetica,sans-serif;font-size:1.45em;">为什么选择 DelphiCode</h2>
+<ul style="font-family:Arial,Helvetica,sans-serif;line-height:1.7;color:#1f2937;margin:0.5em 0 1em 1.5em;">
+<li style="margin:0.35em 0;"><strong style="color:#1d4ed8;">自带 Agent</strong> — 无专有云、无锁定；使用你已信任的 harness</li>
+<li style="margin:0.35em 0;"><strong style="color:#1d4ed8;">AI 在你的 IDE 内部工作，而非其旁</strong> — 它读取真实编辑器状态、通过 IDE 编辑、放置组件、编译并验证</li>
+<li style="margin:0.35em 0;"><strong style="color:#1d4ed8;">每一步改动都清晰可见</strong> — 清晰的 diff 视图、语法高亮，以及全程可见的推理过程</li>
+<li style="margin:0.35em 0;"><strong style="color:#1d4ed8;">尊重你的工作流</strong> — 单用户安装、无需管理员权限、卸载便捷</li>
+<li style="margin:0.35em 0;"><strong style="color:#1d4ed8;">开源免费</strong> — 无注册、无试用、无授权服务器；所有功能对所有用户开放，
+  各代理工具自行管理账号与凭据</li>
+</ul>
+<blockquote>
+<p style="font-family:Arial,Helvetica,sans-serif;line-height:1.7;color:#1f2937;">DelphiCode 是面向希望让 agent 与 IDE 一起（而不是绕开 IDE）构建 Delphi 软件
+的开发者的 AI 开发助手。</p>
+</blockquote>

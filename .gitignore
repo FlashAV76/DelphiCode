@@ -1,0 +1,34 @@
+﻿/Bin/User
+__history
+*.dcu
+*.dsk
+*.drc
+*.local
+*.old
+*.identcache
+*.lps
+*.rsj
+*.map
+*.dll
+*.exe
+*.ppu
+*.compiled
+*.or
+*.o
+*.~*
+*.log
+DawnWebGPUCache
+DawnGraphiteCache
+Extension Scripts
+Default
+_metadata
+extensions_crx_cache
+component_crx_cache
+EBWebView
+*.res
+!Source/DelphiCode/delphicode.res
+test-opencode.js
+docs/superpowers/plans/
+# Inno Setup output directory (Tool\CnWizSetup\DelphiCode.iss OutputDir); the
+# setup .exe is published as a GitHub release asset, never committed.
+/Install/
